@@ -52,7 +52,6 @@ Display Detected Objects
 https://github.com/ultralytics/ultralytics
 
 **Platform:** Anaconda + Jupyter Notebook only.
-
 ## Program
 ```
 import cv2
@@ -153,6 +152,4 @@ cap.release()
 cv2.destroyAllWindows()
 ```
 ## Output
-<img width="635" height="507" alt="lingesh image" src="https://github.com/user-attachments/assets/cecb084c-a3e3-49dd-ac55-48fa459b9290" />
-
-
+<img width="1513" height="1040" alt="WhatsApp Image 2026-09-25 at 4 24 44 PM" src="https://github.com/user-attachments/assets/12b35269-d48a-4ab8-8de4-6f2d74c7d959" />
